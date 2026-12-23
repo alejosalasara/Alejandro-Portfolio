@@ -64,7 +64,7 @@ function Works({ onNav }) {
                 }
               }}>
               <span className="w-title">{w.title}</span>
-              {w.tall && <span className="w-count">100+ clients</span>}
+              {w.tall && <span className="w-count">90+ clients</span>}
               <span className="w-meta">{t(w.metaKey)}</span>
               <span className="w-arrow"><Icon name={'arrow-right'} size={28} /></span>
             </div>
